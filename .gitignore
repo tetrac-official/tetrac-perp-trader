@@ -1,0 +1,33 @@
+# Secrets — never ship
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# macOS / editor cruft
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# clawhub local artifacts
+.clawhub/
+clawhub-*.log
+
+# publish.sh scratch
+/tmp/clawhub-whoami
+
+# Build / packaging output (we ship the binaries directly under scripts/, nothing else)
+dist/
+build/
+*.tgz
+*.tar.gz
+node_modules/
+
+# OS-specific binaries we don't bundle yet (avoid accidentally committing local builds)
+scripts/skill-trading-darwin-x64
+scripts/skill-trading-windows-x64.exe
+scripts/skill-trading-linux-arm64
