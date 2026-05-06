@@ -102,7 +102,7 @@ watchlist, portfolio thresholds).
 
 If a downstream OpenClaw scan flags this skill as suspicious, the source repo
 is right here for review and the binary is reproducible from
-[`tetrac-official/skill-trading`](https://github.com/tetrac-official) Rust
+[`tetrac-official/rust-cli-ttc-api`](https://github.com/tetrac-official/rust-cli-ttc-api) Rust
 sources.
 
 ## Quick examples
